@@ -22,7 +22,7 @@ with Server(["dart", "run", "bin/server.dart", "--config=../configs/riverside.js
 
 ap = AppPlayer()
 for shop in ("riverside", "hilltop"):
-    ap.register_server(f"com.makemind.sample.shop.{shop}", f"Counter ({shop})", cwd=SERVER,
+    ap.register_server(f"com.makemind.sample.shop.{shop}", f"Counter ({shop})", server_dir=SERVER,
                        args=["run", "bin/server.dart", f"--config=../configs/{shop}.json"])
 ap.restart()
 ap.open_server("com.makemind.sample.shop.riverside")
